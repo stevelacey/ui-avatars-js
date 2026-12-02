@@ -14,16 +14,19 @@ export function buildUrl(base, params) {
   return `${base}?${query}`
 }
 
-export function isLocal(url) {
-  if (!url.includes('://')) {
-    return true
-  }
-
+export function hostname(url) {
   const authority = url.split('://')[1].split(/[/?#]/)[0]
-  let host = authority.replace(/^.*@/, '')
-  host = host.startsWith('[') ? host.slice(1).split(']')[0] : host.split(':')[0]
+  const host = authority.replace(/^.*@/, '')
 
-  return LOCAL_HOST.test(host.toLowerCase().replace(/\.+$/, ''))
+  return (host.startsWith('[') ? host.slice(1).split(']')[0] : host.split(':')[0]).toLowerCase().replace(/\.+$/, '')
+}
+
+export function isLocal(url) {
+  return !url.includes('://') || LOCAL_HOST.test(hostname(url))
+}
+
+export function isKnownHost(url) {
+  return url.includes('.') || (url.includes('://') && hostname(url) === 'localhost')
 }
 
 export function parseHostname(value) {

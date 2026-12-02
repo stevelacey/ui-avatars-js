@@ -7724,6 +7724,350 @@
                 "source": "notasource"
             },
             "error": "unknown source: 'notasource'"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada Lovelace",
+                "host": "localhost"
+            },
+            "url": "https://localhost/api/AL/128/f9731633/f97316/2/0.4/0/1/1/svg"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada Lovelace",
+                "host": "localhost",
+                "rounded": true
+            },
+            "url": "https://localhost/api/AL/128/f9731633/f97316/2/0.4/1/1/1/svg"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada Lovelace",
+                "mask": "hexagon",
+                "proxy": "localhost"
+            },
+            "url": "https://localhost/?url=https%3A%2F%2Fui-avatars.com%2Fapi%2FAL%2F128%2Ff9731633%2Ff97316%2F2%2F0.4%2F0%2F1%2F1%2Fsvg&fit=cover&w=128&h=128&mask=hexagon&output=png"
+        },
+        {
+            "config": [],
+            "input": {
+                "email": "ada@example.com",
+                "proxy": "localhost"
+            },
+            "url": "https://www.gravatar.com/avatar/b5fc85e55755f9e0d030a10ab4429b6b2944855f9a0d60077fe832becbc41d72?s=128&d=https%3A%2F%2Fui-avatars.com%2Fapi%2FAD%2F128%2Frgba%28139%2C92%2C246%2C0.2%29%2F8b5cf6%2F2%2F0.4%2F0%2F1%2F1%2Fpng"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada Lovelace",
+                "email": "ada@example.com",
+                "source": "localhost"
+            },
+            "url": "https://localhost/avatar/b5fc85e55755f9e0d030a10ab4429b6b2944855f9a0d60077fe832becbc41d72?s=128&d=https%3A%2F%2Fui-avatars.com%2Fapi%2FAL%2F128%2F8b5cf633%2F8b5cf6%2F2%2F0.4%2F0%2F1%2F1%2Fsvg"
+        },
+        {
+            "config": {
+                "source": "localhost"
+            },
+            "input": {
+                "email": "ada@example.com"
+            },
+            "url": "https://localhost/avatar/b5fc85e55755f9e0d030a10ab4429b6b2944855f9a0d60077fe832becbc41d72?s=128&d=https%3A%2F%2Fui-avatars.com%2Fapi%2FAD%2F128%2F8b5cf633%2F8b5cf6%2F2%2F0.4%2F0%2F1%2F1%2Fsvg"
+        },
+        {
+            "config": {
+                "proxy": "localhost"
+            },
+            "input": {
+                "name": "Ada Lovelace",
+                "image": "https://example.com/ada.png"
+            },
+            "url": "https://localhost/?url=https%3A%2F%2Fexample.com%2Fada.png&default=https%3A%2F%2Fui-avatars.com%2Fapi%2FAL%2F128%2Ff9731633%2Ff97316%2F2%2F0.4%2F0%2F1%2F1%2Fsvg&fit=cover&w=128&h=128&output=png"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada Lovelace",
+                "host": "localhost:3000"
+            },
+            "url": "https://localhost:3000/api/AL/128/f9731633/f97316/2/0.4/0/1/1/svg"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada Lovelace",
+                "host": "localhost:3000",
+                "rounded": true
+            },
+            "url": "https://localhost:3000/api/AL/128/f9731633/f97316/2/0.4/1/1/1/svg"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada Lovelace",
+                "mask": "hexagon",
+                "proxy": "localhost:3000"
+            },
+            "url": "https://localhost:3000/?url=https%3A%2F%2Fui-avatars.com%2Fapi%2FAL%2F128%2Ff9731633%2Ff97316%2F2%2F0.4%2F0%2F1%2F1%2Fsvg&fit=cover&w=128&h=128&mask=hexagon&output=png"
+        },
+        {
+            "config": [],
+            "input": {
+                "email": "ada@example.com",
+                "proxy": "localhost:3000"
+            },
+            "url": "https://www.gravatar.com/avatar/b5fc85e55755f9e0d030a10ab4429b6b2944855f9a0d60077fe832becbc41d72?s=128&d=https%3A%2F%2Fui-avatars.com%2Fapi%2FAD%2F128%2Frgba%28139%2C92%2C246%2C0.2%29%2F8b5cf6%2F2%2F0.4%2F0%2F1%2F1%2Fpng"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada Lovelace",
+                "email": "ada@example.com",
+                "source": "localhost:3000"
+            },
+            "url": "https://localhost:3000/avatar/b5fc85e55755f9e0d030a10ab4429b6b2944855f9a0d60077fe832becbc41d72?s=128&d=https%3A%2F%2Fui-avatars.com%2Fapi%2FAL%2F128%2F8b5cf633%2F8b5cf6%2F2%2F0.4%2F0%2F1%2F1%2Fsvg"
+        },
+        {
+            "config": {
+                "source": "localhost:3000"
+            },
+            "input": {
+                "email": "ada@example.com"
+            },
+            "url": "https://localhost:3000/avatar/b5fc85e55755f9e0d030a10ab4429b6b2944855f9a0d60077fe832becbc41d72?s=128&d=https%3A%2F%2Fui-avatars.com%2Fapi%2FAD%2F128%2F8b5cf633%2F8b5cf6%2F2%2F0.4%2F0%2F1%2F1%2Fsvg"
+        },
+        {
+            "config": {
+                "proxy": "localhost:3000"
+            },
+            "input": {
+                "name": "Ada Lovelace",
+                "image": "https://example.com/ada.png"
+            },
+            "url": "https://localhost:3000/?url=https%3A%2F%2Fexample.com%2Fada.png&default=https%3A%2F%2Fui-avatars.com%2Fapi%2FAL%2F128%2Ff9731633%2Ff97316%2F2%2F0.4%2F0%2F1%2F1%2Fsvg&fit=cover&w=128&h=128&output=png"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada Lovelace",
+                "host": "http://localhost:3000"
+            },
+            "url": "http://localhost:3000/api/AL/128/f9731633/f97316/2/0.4/0/1/1/svg"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada Lovelace",
+                "host": "http://localhost:3000",
+                "rounded": true
+            },
+            "url": "http://localhost:3000/api/AL/128/f9731633/f97316/2/0.4/1/1/1/svg"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada Lovelace",
+                "mask": "hexagon",
+                "proxy": "http://localhost:3000"
+            },
+            "url": "http://localhost:3000/?url=https%3A%2F%2Fui-avatars.com%2Fapi%2FAL%2F128%2Ff9731633%2Ff97316%2F2%2F0.4%2F0%2F1%2F1%2Fsvg&fit=cover&w=128&h=128&mask=hexagon&output=png"
+        },
+        {
+            "config": [],
+            "input": {
+                "email": "ada@example.com",
+                "proxy": "http://localhost:3000"
+            },
+            "url": "https://www.gravatar.com/avatar/b5fc85e55755f9e0d030a10ab4429b6b2944855f9a0d60077fe832becbc41d72?s=128&d=https%3A%2F%2Fui-avatars.com%2Fapi%2FAD%2F128%2Frgba%28139%2C92%2C246%2C0.2%29%2F8b5cf6%2F2%2F0.4%2F0%2F1%2F1%2Fpng"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada Lovelace",
+                "email": "ada@example.com",
+                "source": "http://localhost:3000"
+            },
+            "url": "http://localhost:3000/avatar/b5fc85e55755f9e0d030a10ab4429b6b2944855f9a0d60077fe832becbc41d72?s=128&d=https%3A%2F%2Fui-avatars.com%2Fapi%2FAL%2F128%2F8b5cf633%2F8b5cf6%2F2%2F0.4%2F0%2F1%2F1%2Fsvg"
+        },
+        {
+            "config": {
+                "source": "http://localhost:3000"
+            },
+            "input": {
+                "email": "ada@example.com"
+            },
+            "url": "http://localhost:3000/avatar/b5fc85e55755f9e0d030a10ab4429b6b2944855f9a0d60077fe832becbc41d72?s=128&d=https%3A%2F%2Fui-avatars.com%2Fapi%2FAD%2F128%2F8b5cf633%2F8b5cf6%2F2%2F0.4%2F0%2F1%2F1%2Fsvg"
+        },
+        {
+            "config": {
+                "proxy": "http://localhost:3000"
+            },
+            "input": {
+                "name": "Ada Lovelace",
+                "image": "https://example.com/ada.png"
+            },
+            "url": "http://localhost:3000/?url=https%3A%2F%2Fexample.com%2Fada.png&default=https%3A%2F%2Fui-avatars.com%2Fapi%2FAL%2F128%2Ff9731633%2Ff97316%2F2%2F0.4%2F0%2F1%2F1%2Fsvg&fit=cover&w=128&h=128&output=png"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada Lovelace",
+                "host": "LOCALHOST:8080"
+            },
+            "url": "https://LOCALHOST:8080/api/AL/128/f9731633/f97316/2/0.4/0/1/1/svg"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada Lovelace",
+                "host": "LOCALHOST:8080",
+                "rounded": true
+            },
+            "url": "https://LOCALHOST:8080/api/AL/128/f9731633/f97316/2/0.4/1/1/1/svg"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada Lovelace",
+                "mask": "hexagon",
+                "proxy": "LOCALHOST:8080"
+            },
+            "url": "https://LOCALHOST:8080/?url=https%3A%2F%2Fui-avatars.com%2Fapi%2FAL%2F128%2Ff9731633%2Ff97316%2F2%2F0.4%2F0%2F1%2F1%2Fsvg&fit=cover&w=128&h=128&mask=hexagon&output=png"
+        },
+        {
+            "config": [],
+            "input": {
+                "email": "ada@example.com",
+                "proxy": "LOCALHOST:8080"
+            },
+            "url": "https://www.gravatar.com/avatar/b5fc85e55755f9e0d030a10ab4429b6b2944855f9a0d60077fe832becbc41d72?s=128&d=https%3A%2F%2Fui-avatars.com%2Fapi%2FAD%2F128%2Frgba%28139%2C92%2C246%2C0.2%29%2F8b5cf6%2F2%2F0.4%2F0%2F1%2F1%2Fpng"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada Lovelace",
+                "email": "ada@example.com",
+                "source": "LOCALHOST:8080"
+            },
+            "url": "https://LOCALHOST:8080/avatar/b5fc85e55755f9e0d030a10ab4429b6b2944855f9a0d60077fe832becbc41d72?s=128&d=https%3A%2F%2Fui-avatars.com%2Fapi%2FAL%2F128%2F8b5cf633%2F8b5cf6%2F2%2F0.4%2F0%2F1%2F1%2Fsvg"
+        },
+        {
+            "config": {
+                "source": "LOCALHOST:8080"
+            },
+            "input": {
+                "email": "ada@example.com"
+            },
+            "url": "https://LOCALHOST:8080/avatar/b5fc85e55755f9e0d030a10ab4429b6b2944855f9a0d60077fe832becbc41d72?s=128&d=https%3A%2F%2Fui-avatars.com%2Fapi%2FAD%2F128%2F8b5cf633%2F8b5cf6%2F2%2F0.4%2F0%2F1%2F1%2Fsvg"
+        },
+        {
+            "config": {
+                "proxy": "LOCALHOST:8080"
+            },
+            "input": {
+                "name": "Ada Lovelace",
+                "image": "https://example.com/ada.png"
+            },
+            "url": "https://LOCALHOST:8080/?url=https%3A%2F%2Fexample.com%2Fada.png&default=https%3A%2F%2Fui-avatars.com%2Fapi%2FAL%2F128%2Ff9731633%2Ff97316%2F2%2F0.4%2F0%2F1%2F1%2Fsvg&fit=cover&w=128&h=128&output=png"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada",
+                "host": "gravtar"
+            },
+            "error": "unknown host: 'https://gravtar'"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada",
+                "proxy": "gravtar"
+            },
+            "error": "unknown proxy: 'https://gravtar'"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada",
+                "source": "gravtar"
+            },
+            "error": "unknown source: 'gravtar'"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada",
+                "host": "http://gravtar"
+            },
+            "error": "unknown host: 'http://gravtar'"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada",
+                "proxy": "http://gravtar"
+            },
+            "error": "unknown proxy: 'http://gravtar'"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada",
+                "source": "http://gravtar"
+            },
+            "error": "unknown source: 'http://gravtar'"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada",
+                "host": "notlocalhost:3000"
+            },
+            "error": "unknown host: 'https://notlocalhost:3000'"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada",
+                "proxy": "notlocalhost:3000"
+            },
+            "error": "unknown proxy: 'https://notlocalhost:3000'"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada",
+                "source": "notlocalhost:3000"
+            },
+            "error": "unknown source: 'notlocalhost:3000'"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada",
+                "host": "localhostx"
+            },
+            "error": "unknown host: 'https://localhostx'"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada",
+                "proxy": "localhostx"
+            },
+            "error": "unknown proxy: 'https://localhostx'"
+        },
+        {
+            "config": [],
+            "input": {
+                "name": "Ada",
+                "source": "localhostx"
+            },
+            "error": "unknown source: 'localhostx'"
         }
     ],
     "initials": [

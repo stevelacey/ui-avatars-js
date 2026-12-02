@@ -64,6 +64,26 @@ describe('Avatars', () => {
     expect(() => new Avatars().build({ email: EMAIL, hash: 'sha1' })).toThrow("unknown hash: 'sha1'")
   })
 
+  test.each([
+    ['localhost', 'https://localhost'],
+    ['localhost:3000', 'https://localhost:3000'],
+    ['http://localhost:3000', 'http://localhost:3000'],
+  ])('allows %s without a dot', (value, expected) => {
+    expect(new Avatars().build({ name: NAME, host: value })).toContain(`${expected}/api/`)
+    expect(new Avatars().build({ name: NAME, mask: 'hexagon', proxy: value }).startsWith(`${expected}/?url=`)).toBe(
+      true,
+    )
+    expect(new Avatars().build({ name: NAME, email: EMAIL, source: value }).startsWith(`${expected}/avatar/`)).toBe(
+      true,
+    )
+  })
+
+  test.each(['gravtar', 'http://gravtar', 'notlocalhost:3000'])('still throws on the dotless %s', (value) => {
+    expect(() => new Avatars().build({ name: NAME, host: value })).toThrow('unknown host')
+    expect(() => new Avatars().build({ name: NAME, proxy: value })).toThrow('unknown proxy')
+    expect(() => new Avatars().build({ name: NAME, email: EMAIL, source: value })).toThrow('unknown source')
+  })
+
   test('colors are valid and unique hex triples', () => {
     for (const color of COLORS) {
       expect(color).toMatch(/^#[0-9a-f]{6}$/)

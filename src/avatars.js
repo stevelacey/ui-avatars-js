@@ -1,7 +1,17 @@
 import { initials } from './initials.js'
 import { md5 } from './md5.js'
 import { sha256 } from './sha256.js'
-import { buildUrl, hexdec, isLocal, parseHostname, rawUrlEncode, roundHalfEven, substr, withScheme } from './utils.js'
+import {
+  buildUrl,
+  hexdec,
+  isKnownHost,
+  isLocal,
+  parseHostname,
+  rawUrlEncode,
+  roundHalfEven,
+  substr,
+  withScheme,
+} from './utils.js'
 
 // Tailwind's 500 shades, in rainbow order
 export const COLORS = [
@@ -97,11 +107,11 @@ export class Avatars {
       throw new Error('requires at least one of name or email')
     }
 
-    if (host && !host.includes('.')) {
+    if (host && !isKnownHost(host)) {
       throw new Error(`unknown host: '${host}'`)
     }
 
-    if (proxy && !proxy.includes('.')) {
+    if (proxy && !isKnownHost(proxy)) {
       throw new Error(`unknown proxy: '${proxy}'`)
     }
 
@@ -113,7 +123,7 @@ export class Avatars {
       throw new Error(`unknown hash: '${hash}'`)
     }
 
-    if (origin && !origin.includes('.')) {
+    if (origin && !isKnownHost(origin)) {
       throw new Error(`unknown source: '${source}'`)
     }
 
